@@ -9,6 +9,6 @@ Here is where we will post how to download, run, and use this project.
 
 3. In Godot, import the ZIP file from the project window.
 
-### Click the play button at the top right corner to play the main scene!
+
 
 
